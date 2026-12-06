@@ -5,17 +5,6 @@
 * 🚀 SWE @ Lyrebird Health
 * 🎓 Computer Science + CS @ Monash University
 
-
-###  Skills
-
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![LangChain](https://img.shields.io/badge/langchain-%231C3C3C.svg?style=for-the-badge&logo=langchain&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white)
-
 ### Social Media
 <a href="https://www.linkedin.com/in/htphillips/" target="_blank">
   <img width="35" height="35" alt="LinkedIn" src="https://github.com/user-attachments/assets/e4e88b4c-848d-47a5-b84d-854fdd9601f4" />
