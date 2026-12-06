@@ -3,7 +3,7 @@
 ###  About Me
 
 * 🚀 SWE @ Lyrebird Health
-* 🎓 Computer Science + CS @ Monash University
+* 🎓 CS @ Monash University
 
 ### Social Media
 <a href="https://www.linkedin.com/in/htphillips/" target="_blank">
